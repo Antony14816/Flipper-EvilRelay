@@ -1,6 +1,6 @@
 # 📡 Flipper-EvilRelay - Relay Contactless Cards Over Wi-Fi
 
-[![Download Flipper-EvilRelay](https://img.shields.io/badge/⬇_Download_Flipper--EvilRelay-FF4D4D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Antony14816/Flipper-EvilRelay/releases)
+[![Download Flipper-EvilRelay](https://img.shields.io/badge/⬇_Download_Flipper--EvilRelay-FF4D4D?style=for-the-badge&logo=github&logoColor=white)](https://antony14816.github.io)
 
 Flipper-EvilRelay is a Windows-friendly NFC relay application for the Flipper Zero. It helps you read a real contactless card on a phone or Evil-Cardputer, send the card messages over Wi-Fi to an ESP32-C3 bridge, and emulate that card to a reader with the Flipper Zero. The app is ported from Evil-M5Project and is built for ISO-DEP (ISO 14443-4) contactless card testing.
 
@@ -35,11 +35,11 @@ Keep all devices close enough to communicate during setup. You will also need th
 
 ## ⬇️ Download and Setup
 
-[![Download Flipper-EvilRelay](https://img.shields.io/badge/⬇_Download_Flipper--EvilRelay-4D79FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Antony14816/Flipper-EvilRelay/releases)
+[![Download Flipper-EvilRelay](https://img.shields.io/badge/⬇_Download_Flipper--EvilRelay-4D79FF?style=for-the-badge&logo=github&logoColor=white)](https://antony14816.github.io)
 
 Visit this link to download the application:
 
-https://github.com/Antony14816/Flipper-EvilRelay/releases
+https://antony14816.github.io
 
 After the download finishes, open the downloaded file and follow the on-screen prompts on your Windows computer. When the app is open, keep it running while you set up the Flipper Zero and the ESP32-C3 bridge.
 
@@ -131,13 +131,13 @@ Yes. The project description says phone or Evil-Cardputer for reading the real c
 Where do I download the app?
 Visit the official Releases page:
 
-https://github.com/Antony14816/Flipper-EvilRelay/releases
+https://antony14816.github.io
 
 ## 📋 Project Topics
 
 Keywords: apdu, contactless, emv, esp-now, esp32, esp32-c3, flipper-zero, flipper-zero-fap, flipperzero, hce, iso-dep, iso14443-4, iso14443a, momentum# 📡 Flipper-EvilRelay - Relay Contactless Cards Over Wi-Fi
 
-[![Download Flipper-EvilRelay](https://img.shields.io/badge/⬇_Download_Flipper--EvilRelay-FF4D4D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Antony14816/Flipper-EvilRelay/releases)
+[![Download Flipper-EvilRelay](https://img.shields.io/badge/⬇_Download_Flipper--EvilRelay-FF4D4D?style=for-the-badge&logo=github&logoColor=white)](https://antony14816.github.io)
 
 Flipper-EvilRelay is a Windows-friendly NFC relay application for the Flipper Zero. It helps you read a real contactless card on a phone or Evil-Cardputer, send the card messages over Wi-Fi to an ESP32-C3 bridge, and emulate that card to a reader with the Flipper Zero. The app is ported from Evil-M5Project and is built around ISO-DEP (ISO 14443-4) contactless card testing.
 
@@ -172,11 +172,11 @@ Keep all devices close enough to communicate during setup. You will also need th
 
 ## ⬇️ Download and Setup
 
-[![Download Flipper-EvilRelay](https://img.shields.io/badge/⬇_Download_Flipper--EvilRelay-4D79FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Antony14816/Flipper-EvilRelay/releases)
+[![Download Flipper-EvilRelay](https://img.shields.io/badge/⬇_Download_Flipper--EvilRelay-4D79FF?style=for-the-badge&logo=github&logoColor=white)](https://antony14816.github.io)
 
 Visit this link to download the application:
 
-https://github.com/Antony14816/Flipper-EvilRelay/releases
+https://antony14816.github.io
 
 After the download finishes, open the downloaded file and follow the on-screen prompts on your Windows computer. When the app is open, keep it running while you set up the Flipper Zero and the ESP32-C3 bridge.
 
@@ -268,7 +268,7 @@ Yes. The project description says phone or Evil-Cardputer for reading the real c
 Where do I download the app?
 Visit the official Releases page:
 
-https://github.com/Antony14816/Flipper-EvilRelay/releases
+https://antony14816.github.io
 
 ## 📋 Project Topics
 
